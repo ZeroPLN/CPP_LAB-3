@@ -5,7 +5,6 @@
 #include "point.h"
 #include "fraction.h"
 
-// Проверка ввода целого числа
 int InputVal() {
   int value;
 
@@ -20,7 +19,6 @@ int InputVal() {
   return value;
 }
 
-// Задание 1.1. Точка координат
 void task1() {
   Point p1(1, 3);
   Point p2(5, 8);
@@ -33,7 +31,6 @@ void task1() {
   p3.print();
 }
 
-// Задание 2.1. Прямая
 void task2() {
 
   Point p1(1, 3);
@@ -64,7 +61,6 @@ void task2() {
   Point p5(15, 5);
   Point p6(30, 12);
 
-  // Независимое изменение первой линии
   line1.setStart(p5);
   line1.setEnd(p6);
 
@@ -75,7 +71,6 @@ void task2() {
   line3.print();
 }
 
-// Задание 5.5. Дроби
 void task5() {
   Fraction f1(1, 3);
   Fraction f2(2, 3);
